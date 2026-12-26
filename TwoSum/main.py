@@ -6,9 +6,10 @@ def TwoSum(nums, target):
         if required in seen:
             return[seen[required],index]
         seen[num]=index
+    return 'No two sum solution found'
 
 if __name__ == '__main__':
-    nums = [2, 7, 11, 15]
+    nums = [2, 0, 1, 7, 11]
     target = 9
     result = TwoSum(nums, target)
     print(result)
